@@ -11,14 +11,14 @@ An AI-powered literature review assistant that synthesizes academic papers into 
 
 ## Key Features
 
-* ** Multi-Paper Extraction:** Upload up to 3 PDFs for simultaneous text extraction and cross-paper intelligence.
-* ** Individual Paper Summaries:** Automatically breaks down each paper into its *Problem Statement*, *Methodology*, *Results*, *Conclusion*, and *Key Contributions*.
-* ** Cross-Paper Synthesis:** Finds overarching **Common Themes**, **Shared Limitations**, and **Future Directions** across all uploaded papers.
-* ** Research Gap Identification:** Pinpoints unexplored research gaps to help frame new research questions or dissertation topics.
-* ** Instant Literature Review:** Generates a publication-ready, integrated literature review paragraph connecting all source materials.
-* ** "Explain Like I'm 15" (ELI15):** Translates complex academic jargon into intuitive, accessible summaries without sacrificing accuracy.
-* ** Ultra-Fast Processing:** Powered by Groq's high-speed inference engine using the **Llama 3.3 70B Versatile** model.
-* ** Privacy-Conscious Architecture:** In-memory PDF text extraction—your files are processed transiently and never stored on disk.
+* **Multi-Paper Extraction:** Upload up to 3 PDFs for simultaneous text extraction and cross-paper intelligence.
+* **Individual Paper Summaries:** Automatically breaks down each paper into its *Problem Statement*, *Methodology*, *Results*, *Conclusion*, and *Key Contributions*.
+* **Cross-Paper Synthesis:** Finds overarching **Common Themes**, **Shared Limitations**, and **Future Directions** across all uploaded papers.
+* **Research Gap Identification:** Pinpoints unexplored research gaps to help frame new research questions or dissertation topics.
+* **Instant Literature Review:** Generates a publication-ready, integrated literature review paragraph connecting all source materials.
+* **"Explain Like I'm 15" (ELI15):** Translates complex academic jargon into intuitive, accessible summaries without sacrificing accuracy.
+* **Ultra-Fast Processing:** Powered by Groq's high-speed inference engine using the **Llama 3.3 70B Versatile** model.
+* **Privacy-Conscious Architecture:** In-memory PDF text extraction—your files are processed transiently and never stored on disk.
 
 ---
 
