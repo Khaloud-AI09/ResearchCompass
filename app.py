@@ -20,6 +20,7 @@ HTML_HEAD = """
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel ="icon" type = "image/jpg"href ="">
     <title>Research Compass | AI Literature Review</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -158,7 +159,7 @@ HTML_RESULTS = """
 
 HTML_FOOTER_JS = """
     <footer class="bg-slate-900 text-slate-400 py-6 text-center text-sm no-print">
-        <p>Built with Flask, pypdf, and Groq Llama 3.3. &copy; 2026 Research Compass.</p>
+        <p>Built by Khaloud Altaf Mir. &copy; 2026 Research Compass.</p>
     </footer>
 
     <script>
